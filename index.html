@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Collective Shelf</title>
+    <meta
+      name="description"
+      content="Storefront theo phong cách collshp.com dành cho creator và affiliate."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Space+Grotesk:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar">
+        <a class="brand" href="#hero">
+          <span class="brand-mark">C</span>
+          <span class="brand-copy">
+            <strong>Collective Shelf</strong>
+            <small>Creator storefront</small>
+          </span>
+        </a>
+
+        <nav class="topnav" aria-label="Điều hướng">
+          <a href="#collections">Bộ sưu tập</a>
+          <a href="#shop">Sản phẩm</a>
+          <a href="#story">Câu chuyện</a>
+        </nav>
+
+        <a class="ghost-button" href="#shop">Xem ngay</a>
+      </header>
+
+      <main>
+        <section class="hero" id="hero">
+          <div class="hero-copy">
+            <p class="eyebrow">CURATED BY PHUONG LE</p>
+            <h1>
+              Bộ sưu tập mua sắm
+              <span>gọn, đẹp, chuyển đổi tốt.</span>
+            </h1>
+            <p class="hero-text">
+              Một landing page kiểu collshp.com dành cho creator hoặc affiliate:
+              gom sản phẩm nổi bật, kể câu chuyện thương hiệu, và đẩy người dùng
+              vào đúng CTA.
+            </p>
+
+            <div class="hero-actions">
+              <a class="primary-button" href="#shop">Mua theo bộ sưu tập</a>
+              <a class="secondary-button" href="#story">Xem cách hoạt động</a>
+            </div>
+
+            <ul class="hero-stats" aria-label="Số liệu nổi bật">
+              <li>
+                <strong>28k</strong>
+                <span>lượt bấm mỗi tháng</span>
+              </li>
+              <li>
+                <strong>4.9/5</strong>
+                <span>điểm yêu thích</span>
+              </li>
+              <li>
+                <strong>62%</strong>
+                <span>đến từ mobile</span>
+              </li>
+            </ul>
+          </div>
+
+          <aside class="hero-panel" aria-label="Bảng giới thiệu">
+            <div class="profile-card">
+              <div class="avatar" aria-hidden="true">PL</div>
+              <div>
+                <p class="mini-label">Creator note</p>
+                <h2>Everything I actually use.</h2>
+              </div>
+            </div>
+
+            <div class="signal-card">
+              <p class="mini-label">Top drop this week</p>
+              <div class="signal-art signal-art-sunset"></div>
+              <div class="signal-meta">
+                <div>
+                  <strong>Desk Reset Bundle</strong>
+                  <span>Setup lại góc làm việc trong 5 món.</span>
+                </div>
+                <a href="#shop">Mở bundle</a>
+              </div>
+            </div>
+
+            <div class="bullet-panel">
+              <p>Mỗi thẻ sản phẩm có thể trỏ sang link affiliate, Shopee, TikTok Shop hoặc landing nội bộ.</p>
+            </div>
+          </aside>
+        </section>
+
+        <section class="collections" id="collections">
+          <div class="section-heading">
+            <p class="eyebrow">FEATURED COLLECTIONS</p>
+            <h2>Những kệ hàng được gom theo nhu cầu thật</h2>
+          </div>
+
+          <div class="collection-grid">
+            <article class="collection-card collection-card-large">
+              <div class="collection-art collection-art-peach"></div>
+              <div class="collection-content">
+                <p class="mini-label">01 / Workday Reset</p>
+                <h3>Đồ bàn làm việc cho người thích setup gọn</h3>
+                <p>
+                  Kết hợp tech, decor và dụng cụ giúp workspace nhìn có chủ đích
+                  thay vì chỉ là “để đủ dùng”.
+                </p>
+              </div>
+            </article>
+
+            <article class="collection-card">
+              <div class="collection-art collection-art-olive"></div>
+              <div class="collection-content">
+                <p class="mini-label">02 / Weekend Carry</p>
+                <h3>Những món nhỏ đi chơi cuối tuần</h3>
+                <p>Phụ kiện, skincare và tiện ích bỏ túi, ưu tiên đẹp trước rồi mới tới “ổn”.</p>
+              </div>
+            </article>
+
+            <article class="collection-card">
+              <div class="collection-art collection-art-ink"></div>
+              <div class="collection-content">
+                <p class="mini-label">03 / Creator Kit</p>
+                <h3>Starter pack cho người làm nội dung</h3>
+                <p>Mic, đèn, tripod và vài món nhỏ giúp cảnh quay sáng sủa hơn ngay từ điện thoại.</p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="shop" id="shop">
+          <div class="section-heading">
+            <p class="eyebrow">SHOP THE EDIT</p>
+            <h2>Sản phẩm nổi bật</h2>
+          </div>
+
+          <div class="filter-row" id="filters" aria-label="Bộ lọc danh mục"></div>
+          <div class="product-grid" id="product-grid" aria-live="polite"></div>
+        </section>
+
+        <section class="story" id="story">
+          <div class="story-card">
+            <div class="story-copy">
+              <p class="eyebrow">WHY THIS FORMAT WORKS</p>
+              <h2>Giống collshp.com ở tinh thần: link-in-bio nhưng bán hàng tốt hơn.</h2>
+              <p>
+                Trang gom toàn bộ đề xuất vào một flow ngắn: profile rõ, bộ sưu tập
+                có chủ đề, thẻ sản phẩm dễ bấm và CTA không bị loãng.
+              </p>
+            </div>
+
+            <div class="story-metrics">
+              <div>
+                <strong>01</strong>
+                <span>Hero giới thiệu creator và phong cách chọn đồ.</span>
+              </div>
+              <div>
+                <strong>02</strong>
+                <span>Collection card để nhóm sản phẩm thay vì hiển thị rời rạc.</span>
+              </div>
+              <div>
+                <strong>03</strong>
+                <span>Grid sản phẩm có filter để người dùng vào đúng ý định mua.</span>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer-cta">
+        <div>
+          <p class="eyebrow">READY FOR AFFILIATE</p>
+          <h2>Bạn có thể thay nội dung, màu sắc và link bán hàng thật ngay trên layout này.</h2>
+        </div>
+        <a class="primary-button" href="#hero">Quay lại đầu trang</a>
+      </footer>
+    </div>
+
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>
